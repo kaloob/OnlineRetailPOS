@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'inventory',
     'transaction',
     'cart',
+    'erp',
     'import_export',
     'rangefilter',
     'django_admin_logs',
